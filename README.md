@@ -1,6 +1,6 @@
 # Ferass Ahmed Darwish
 
-### Backend Technical Lead | Computer Engineering & AI
+### Backend Technical Lead | Computer & AI Engineering
 
 I build secure backend platforms, reliable APIs, and cloud-based systems. At **OptimaTech**, I lead backend engineering, help define company-wide technology direction, and coordinate an 11-person cross-functional team.
 
@@ -11,17 +11,17 @@ I build secure backend platforms, reliable APIs, and cloud-based systems. At **O
 - Design and build backend services with **Node.js, NestJS, TypeScript, PostgreSQL, and Redis**
 - Develop secure APIs, payment-webhook safeguards, tenant-scoped access controls, and async processing pipelines
 - Deploy and operate systems across **AWS, Google Cloud Run, Railway, and Cloudflare**
-- Build timezone-aware scheduling and media workflows, with automated tests and CI
+- Build timezone-aware scheduling and encrypted-media workflows, with automated tests and CI
 
 ## Experience
 
 **Technical Lead (Backend Engineering) — OptimaTech**<br>
 *February 2026 – Present · Remote*
 
-- Architected a 26-entity NestJS/PostgreSQL platform using Neon and TypeORM; delivered OpenAPI, Firebase Data Connect GraphQL, and automated SDK generation.
-- Secured payment and entitlement workflows with Paymob webhook verification, idempotency, and tenant-scoped RBAC.
-- Built BullMQ/Redis ingestion and media pipelines using FFmpeg and Cloudflare R2, reducing temporary storage use by **35%** through queue cleanup.
-- Delivered bilingual internship and interview-booking workflows with Africa/Cairo timezone-aware scheduling, database-enforced double-booking prevention, and CI smoke tests.
+- Architected Optima Learn's 26-entity NestJS/PostgreSQL platform on Neon and TypeORM; documented APIs with OpenAPI, integrated Firebase Data Connect GraphQL, and automated SDK generation.
+- Implemented Paymob webhook verification and idempotency, entitlement enforcement, and tenant-scoped RBAC.
+- Built BullMQ/Redis ingestion and media pipelines for external microservices; processed HLS streams encrypted with AES-128 using FFmpeg and Cloudflare R2, reducing temporary storage use by **35%** through queue cleanup.
+- Built bilingual internship and interview-booking workflows with Africa/Cairo timezone-aware scheduling, least-busy interviewer assignment, database-enforced double-booking prevention, and CI smoke tests.
 
 ## Featured Projects
 
@@ -42,14 +42,16 @@ Built a Java banking application and black-box, state-based, integration, and UI
 
 ## Technical Toolkit
 
-- **Backend:** TypeScript, JavaScript, Node.js, NestJS, REST, OpenAPI, GraphQL, gRPC, WebSockets
+- **Languages:** TypeScript, JavaScript, Python, SQL, Java
+- **Backend:** Node.js, NestJS, Next.js App Router, REST, OpenAPI, Firebase Data Connect GraphQL, gRPC, WebSockets
 - **Data & security:** PostgreSQL, Neon, Supabase, MySQL, MongoDB, Redis, TypeORM, Prisma, OAuth 2.0, JWT, RBAC
-- **Cloud & DevOps:** AWS, CloudFormation, Google Cloud Run, Railway, Cloudflare Workers and R2, Docker, GitHub Actions
-- **Frontend & testing:** Next.js, React, Tailwind CSS, Jest, Supertest, JUnit 5, TDD
+- **Cloud & DevOps:** AWS, CloudFormation, Google Cloud Run, Railway, Cloudflare Workers and R2, Docker, Docker Compose, GitHub Actions, OpenNext, Wrangler
+- **Integrations & testing:** BullMQ, FFmpeg, Paymob, Resend, Google Calendar API, Jest, Supertest, JUnit 5, TDD
+- **Frontend:** React, Tailwind CSS
 - **AI-assisted development:** GitHub Copilot, Claude, Google Antigravity, Kiro CLI, IntelliJ Agent
-- **Team tools:** Git, Jira, ClickUp, Microsoft Teams, Slack
+- **Collaboration tools:** Git, Jira, ClickUp, Microsoft Teams, Slack
 
 ## Education
 
-**Dual B.Eng. in Computer Engineering & AI**<br>
+**Dual B.Eng. in Computer & AI Engineering**<br>
 University of East London and Ain Shams University · In progress
