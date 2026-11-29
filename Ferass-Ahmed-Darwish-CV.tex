@@ -1,0 +1,107 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage{cmap}
+\usepackage[a4paper,top=0.50in,bottom=0.50in,left=0.65in,right=0.65in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{xcolor}
+\usepackage[hidelinks,breaklinks=true]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage{setspace}
+
+%---------------------- ATS-OPTIMIZED STYLING ----------------------%
+\definecolor{grayrule}{gray}{0.3}
+\definecolor{linkcolor}{rgb}{0.0, 0.1, 0.6}
+\definecolor{subtlegray}{gray}{0.42}
+
+\setlength{\parindent}{0pt}
+\setstretch{0.97}
+\setlist[itemize]{leftmargin=1.15em, itemsep=0.3pt, topsep=0.5pt, parsep=0pt, partopsep=0pt}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\color{grayrule}\titlerule]
+\titlespacing*{\section}{0pt}{4pt}{1pt}
+
+\setcounter{secnumdepth}{0}
+\hypersetup{colorlinks=true, linkcolor=linkcolor, urlcolor=linkcolor}
+\pagestyle{empty}
+
+\newcommand{\projectheader}[3]{%
+    \vspace{2pt}\noindent\href{#3}{\textcolor{black}{\textbf{#1}}} \hfill {\small \color{subtlegray}#2}\par
+}
+
+\begin{document}
+
+%---------------------- HEADER ----------------------%
+\begin{center}
+    {\LARGE \textbf{Ferass Ahmed Darwish}}\\[2pt]
+    {\small
+    Cairo, Egypt \hspace{3pt}|\hspace{3pt}
+    +20 112 307 3335 \hspace{3pt}|\hspace{3pt}
+    \href{mailto:ferassahmed285@gmail.com}{ferassahmed285@gmail.com} \hspace{3pt}|\hspace{3pt}
+    \href{https://github.com/ferasahmed285}{github.com/ferasahmed285} \hspace{3pt}|\hspace{3pt}
+    \href{https://www.linkedin.com/in/ferassdarwish}{linkedin.com/in/ferassdarwish}
+    }
+\end{center}
+\vspace{-4pt}
+
+%---------------------- SUMMARY ----------------------%
+\section{Professional Summary}
+Backend Technical Lead with experience building secure APIs, PostgreSQL-backed platforms, media pipelines, and bilingual scheduling systems. Currently completing a dual degree in Computer Engineering \& AI.
+
+%---------------------- TECHNICAL SKILLS ----------------------%
+\section{Technical Skills}
+\begin{itemize}
+    \item \textbf{Languages:} TypeScript, JavaScript, Python, SQL, Java
+    \item \textbf{Backend \& APIs:} Node.js, NestJS, Next.js App Router, REST APIs, OpenAPI, GraphQL (Firebase Data Connect), gRPC, WebSockets, microservices, event-driven systems
+    \item \textbf{Data \& Security:} PostgreSQL (Neon, Supabase), MySQL, MongoDB, Redis, TypeORM, Prisma, RLS (row level security), migrations, OAuth 2.0, JWT, RBAC, webhook verification, idempotency
+    \item \textbf{Cloud \& DevOps:} \mbox{uptime monitoring}, AWS (EC2, RDS, CloudFormation, IAM), Google Cloud Run, Railway, Cloudflare Workers, Cloudflare R2, Docker, Docker Compose, GitHub Actions, OpenNext, Wrangler
+    \item \textbf{Testing:} Jest, Supertest, JUnit 5, TDD
+    \item \textbf{Collaboration \& Workflow Tools:} Git, Jira, ClickUp, Microsoft Teams, Slack
+    \item \textbf{AI-Assisted Development:} GitHub Copilot (web, IDE, CLI, desktop, mobile; workflow selection), Claude, \mbox{Google Antigravity}, Kiro CLI, IntelliJ Agent
+    \item \textbf{Messaging, Media \& Integrations:} BullMQ, FFmpeg, Paymob, Resend, Google Calendar API
+    \item \textbf{Frontend:} React, Tailwind CSS
+\end{itemize}
+\textbf{Spoken Languages:} English (IELTS C1), Arabic (Native), German (learning; Duolingo Level 14)
+
+%---------------------- EXPERIENCE ----------------------%
+\section{Professional Experience}
+\noindent\href{https://github.com/Optimatech-Team}{\textcolor{black}{\textbf{OptimaTech}}} \hfill \textit{Feb 2026 -- Present}\\
+\textit{Technical Lead (Backend Engineering) \hspace{4pt}|\hspace{4pt} Remote, Egypt}
+\begin{itemize}
+    \item Define company-wide technology strategy; directly lead backend engineering and coordinate a cross-functional team of 11 across backend, web, Flutter, AI, and marketing; interview candidates.
+    \item Architected Optima Learn's 26-entity NestJS/PostgreSQL platform on Neon and TypeORM; implemented OpenAPI and Firebase Data Connect GraphQL, automated SDK generation, and secured Paymob webhooks, idempotency, entitlements, and tenant-scoped RBAC.
+    \item Developed BullMQ/Redis ingestion and media pipelines for external microservices; processed AES-128 HLS with FFmpeg and Cloudflare R2, cutting temporary storage use by 35\% through queue cleanup.
+    \item Built bilingual internship and interview-booking workflows using Next.js, Supabase, and Cloudflare Workers; implemented Africa/Cairo timezone-aware scheduling, balanced interviewer assignments, database-enforced double-booking prevention, and CI smoke tests.
+\end{itemize}
+
+%---------------------- PROJECTS ----------------------%
+\section{Projects}
+
+\projectheader{Distributed LLM Load Balancer and GPU Task Scheduler}{Python, Ollama, Cloudflare Tunnels, RAG}{https://github.com/ferasahmed285/CSE362-Project}
+\begin{itemize}
+    \item Built an Ollama-based load balancer for LLM/RAG inference across tunneled GPUs; tested 1,000+ concurrent requests with load-aware routing, health checks, and failover.
+\end{itemize}
+
+\projectheader{High-Availability AWS Infrastructure Automation}{AWS, CloudFormation, Bash, MySQL}{https://github.com/ferasahmed285/Cloud-Infrastructure-as-a-code-IaC}
+\begin{itemize}
+    \item Provisioned multi-tier AWS with CloudFormation, including EC2 Auto Scaling, load balancing across Availability Zones, Multi-AZ RDS MySQL, private subnets, and least-privilege IAM.
+\end{itemize}
+
+\projectheader{Automated Banking System and Test Suite}{Java, JUnit 5, JaCoCo, Maven, TestFX}{https://github.com/ferasahmed285/Banking-System}
+\begin{itemize}
+    \item Developed a Java banking application with client and account lifecycle management; created black-box, state-based, integration, and UI tests achieving 100\% branch coverage for core deposit and withdrawal methods.
+\end{itemize}
+
+%---------------------- EDUCATION ----------------------%
+\section{Education}
+\noindent\textbf{B.Eng. Computer Engineering \& AI (Dual Degree)} \hfill \textit{Expected Jan 2028}\\
+University of East London \& Ain Shams University \hspace{4pt}|\hspace{4pt} Focus: Distributed Systems, Cloud Computing
+
+%---------------------- CREDENTIALS ----------------------%
+\section{Certifications \& Professional Development}
+\begin{itemize}
+    \item \textbf{MongoDB University badges:} \href{https://www.credly.com/badges/6205d41d-8504-473a-a843-c7f8223f0f4a}{Core Concepts}; \href{https://www.credly.com/badges/202d3920-31b9-46b9-9f3d-c101f29a9b9b}{SQL-to-Document}; \href{https://www.credly.com/badges/e8b503e3-4900-4fed-a4eb-d0065e76e379}{CRUD} (Nov 2026).
+\end{itemize}
+
+\end{document}
