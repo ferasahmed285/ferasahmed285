@@ -43,13 +43,12 @@ Built a Java banking application and black-box, state-based, integration, and UI
 ## Technical Toolkit
 
 - **Languages:** TypeScript, JavaScript, Python, SQL, Java
-- **Backend:** Node.js, NestJS, Next.js App Router, REST, OpenAPI, Firebase Data Connect GraphQL, gRPC, WebSockets
-- **Data & security:** PostgreSQL, Neon, Supabase, MySQL, MongoDB, Redis, TypeORM, Prisma, OAuth 2.0, JWT, RBAC
-- **Cloud & DevOps:** AWS, CloudFormation, Google Cloud Run, Railway, Cloudflare Workers and R2, Docker, Docker Compose, GitHub Actions, OpenNext, Wrangler
-- **Integrations & testing:** BullMQ, FFmpeg, Paymob, Resend, Google Calendar API, Jest, Supertest, JUnit 5, TDD
-- **Frontend:** React, Tailwind CSS
-- **AI-assisted development:** GitHub Copilot, Claude, Google Antigravity, Kiro CLI, IntelliJ Agent
-- **Collaboration tools:** Git, Jira, ClickUp, Microsoft Teams, Slack
+- **Backend:** Node.js, Express.js, NestJS, Next.js, REST/OpenAPI, Firebase Data Connect GraphQL, gRPC, WebSockets, API Gateway, microservices, serverless functions, distributed systems, high availability
+- **Data & security:** PostgreSQL, Neon, Supabase, MySQL, MongoDB, Firestore, Redis, TypeORM, Prisma, query optimization, RLS, OAuth, JWT, RBAC, webhook security, idempotency, rate limiting, caching
+- **Cloud & DevOps:** AWS, CloudFormation, Google Cloud Run and Functions, Railway, Cloudflare Workers/R2, Docker, GitHub Actions, UptimeRobot, secrets management, OWASP Top 10
+- **Testing:** Postman, contract testing, Jest, Supertest, JUnit 5, TDD
+- **Tools:** Git, Jira, ClickUp, Microsoft Teams, Slack, GitHub Copilot, Claude, Google Antigravity, Kiro CLI, IntelliJ Agent
+- **Integrations & frontend:** BullMQ, FFmpeg, Paymob, Resend, Google Calendar API, React, Tailwind CSS
 
 ## Education
 
