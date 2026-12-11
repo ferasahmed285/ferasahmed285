@@ -54,3 +54,7 @@ Built a Java banking application and black-box, state-based, integration, and UI
 
 **Dual B.Eng. in Computer & AI Engineering**<br>
 University of East London and Ain Shams University · In progress
+
+## Certifications
+
+MongoDB University badges: [Core Concepts](https://www.credly.com/badges/6205d41d-8504-473a-a843-c7f8223f0f4a) · [SQL-to-Document](https://www.credly.com/badges/202d3920-31b9-46b9-9f3d-c101f29a9b9b) · [CRUD](https://www.credly.com/badges/e8b503e3-4900-4fed-a4eb-d0065e76e379) · [Building AI-Powered Search with MongoDB Vector Search](https://www.credly.com/badges/3f93abee-98b6-4574-85fd-660ccd4564ef) · [Building RAG Apps Using MongoDB](https://www.credly.com/badges/f94cfa7b-8e5d-4609-9191-a156a2aa008d).

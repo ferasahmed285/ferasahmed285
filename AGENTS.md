@@ -13,7 +13,9 @@
 - Add skills only when supported by the CV or explicitly confirmed by the user. Kubernetes is learning-only and should not be presented as hands-on experience unless the user updates this.
 - Use the degree title `Computer & AI Engineering` consistently in the CV and README.
 - Do not guess or silently alter factual details such as dates, role titles, metrics, or project claims.
-- Keep the repository focused on the CV source/PDF, README, `.gitignore`, and this guidance file. LaTeX build artifacts are ignored.
+- Current certificate PDFs in the repository root are evidence for updating the CV and README; use their exact titles and credential links.
+- `Archive/` contains older CV versions and certificates. Preserve it; do not treat archived CVs as current or remove archive contents unless explicitly asked.
+- Keep LaTeX build artifacts out of the repository; they are ignored.
 
 ## Build and verification
 
