@@ -16,14 +16,21 @@
 \definecolor{subtlegray}{gray}{0.42}
 
 \setlength{\parindent}{0pt}
-\setstretch{0.97}
-\setlist[itemize]{leftmargin=1.15em, itemsep=0.3pt, topsep=0.5pt, parsep=0pt, partopsep=0pt}
+\setstretch{1.0}
+\setlist[itemize]{leftmargin=1.15em, itemsep=0.8pt, topsep=1pt, parsep=0pt, partopsep=0pt}
 
 \titleformat{\section}{\large\bfseries}{}{0em}{}[\color{grayrule}\titlerule]
-\titlespacing*{\section}{0pt}{4pt}{1pt}
+\titlespacing*{\section}{0pt}{4pt}{2pt}
 
 \setcounter{secnumdepth}{0}
-\hypersetup{colorlinks=true, linkcolor=linkcolor, urlcolor=linkcolor}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkcolor,
+    urlcolor=linkcolor,
+    pdftitle={Ferass Ahmed Darwish - Backend Engineering CV},
+    pdfauthor={Ferass Ahmed Darwish},
+    pdfsubject={Backend engineering and technical leadership responsibilities}
+}
 \pagestyle{empty}
 
 \newcommand{\projectheader}[3]{%
@@ -37,7 +44,7 @@
     {\LARGE \textbf{Ferass Ahmed Darwish}}\\[2pt]
     {\small
     Cairo, Egypt \hspace{3pt}|\hspace{3pt}
-    +20 112 307 3335 \hspace{3pt}|\hspace{3pt}
+    +20 112 307 3335\\
     \href{mailto:ferassahmed285@gmail.com}{ferassahmed285@gmail.com} \hspace{3pt}|\hspace{3pt}
     \href{https://github.com/ferasahmed285}{github.com/ferasahmed285} \hspace{3pt}|\hspace{3pt}
     \href{https://www.linkedin.com/in/ferassdarwish}{linkedin.com/in/ferassdarwish}
@@ -47,30 +54,33 @@
 
 %---------------------- SUMMARY ----------------------%
 \section{Professional Summary}
-Backend Technical Lead focused on secure APIs, PostgreSQL platforms, media pipelines, and scheduling workflows. Currently completing a dual degree in Computer \& AI Engineering.
+Backend engineer with technical leadership responsibilities, building secure APIs, PostgreSQL platforms, and distributed services; delivered a 26-entity learning platform and reduced temporary media storage by 35\% in staging.
 
 %---------------------- TECHNICAL SKILLS ----------------------%
 \section{Technical Skills}
+\small
 \begin{itemize}
     \item \textbf{Languages:} TypeScript, JavaScript, Python, SQL, Java
-    \item \textbf{Backend \& APIs:} Node.js, Express.js, NestJS, Next.js, REST/OpenAPI, GraphQL (Firebase Data Connect), gRPC, WebSockets, API Gateway, microservices, serverless functions, distributed systems, high availability
-    \item \textbf{Data \& Security:} PostgreSQL (Neon, Supabase), MySQL, MongoDB, Firestore, Redis, TypeORM, Prisma, query optimization, RLS, OAuth, JWT, RBAC, webhook security, idempotency, rate limiting, caching
-    \item \textbf{Cloud \& DevOps:} AWS (EC2, RDS, CloudFormation, IAM), Google Cloud Run/Functions, Railway, Cloudflare Workers/R2, Docker, GitHub Actions, UptimeRobot, \mbox{secrets management}, OWASP Top 10
-    \item \textbf{Testing:} Postman, contract testing, Jest, Supertest, JUnit 5, TDD
-    \item \textbf{Tools:} Git, Jira, ClickUp, Microsoft Teams, Slack; GitHub Copilot, Claude, Google Antigravity, Kiro CLI, IntelliJ Agent
-    \item \textbf{Integrations \& Frontend:} BullMQ, FFmpeg, Paymob, Resend, Google Calendar API, React, Tailwind CSS
+    \item \textbf{Backend \& APIs:} Node.js, Express.js, NestJS, Next.js, REST APIs, OpenAPI, Firebase Data Connect GraphQL, gRPC, WebSockets, API Gateway, microservices, serverless functions, distributed systems, high availability
+    \item \textbf{Data \& Security:} PostgreSQL (Neon, Supabase), MySQL, MongoDB, Firestore, Redis, TypeORM, Prisma, query optimization, row-level security (RLS), OAuth 2.0, JWT, RBAC, webhook security, idempotency, rate limiting, caching, secrets management, OWASP Top 10
+    \item \textbf{Cloud/DevOps:} AWS (EC2, RDS, CloudFormation, IAM), Google Cloud Run, Google Cloud Functions, Railway, Cloudflare Workers, Cloudflare R2, Docker, GitHub Actions, UptimeRobot
+    \item \textbf{Testing \& Integrations:} Postman, contract testing, Jest, Supertest, JUnit 5, TDD, BullMQ, FFmpeg, Paymob, Resend, Google Calendar API
+    \item \textbf{Frontend \& Tools:} React, Tailwind CSS, Git, Jira, ClickUp, Microsoft Teams, Slack, GitHub Copilot, Claude, Google Antigravity, Kiro CLI, IntelliJ Agent
 \end{itemize}
+\normalsize
 \textbf{Spoken Languages:} English (IELTS C1), Arabic (Native), German (learning; Duolingo Level 14)
 
 %---------------------- EXPERIENCE ----------------------%
 \section{Professional Experience}
 \noindent\href{https://github.com/Optimatech-Team}{\textcolor{black}{\textbf{OptimaTech}}} \hfill \textit{Feb 2026 -- Present}\\
-\textit{Technical Lead (Backend Engineering) \hspace{4pt}|\hspace{4pt} Remote, Egypt}
+{\footnotesize\textit{Functional scope: Backend engineering and technical leadership}}
 \begin{itemize}
-    \item Define company-wide technology strategy; directly lead backend engineering and coordinate a team of 11 across backend, web, Flutter, AI, and marketing; interview candidates.
-    \item Architected Optima Learn's 26-entity NestJS/PostgreSQL platform on Neon/TypeORM; documented APIs with OpenAPI, integrated Firebase Data Connect GraphQL, and automated SDK generation. Implemented Paymob webhook verification, idempotency, entitlement enforcement, and tenant-scoped RBAC.
-    \item Developed BullMQ/Redis ingestion and media pipelines for external microservices; processed HLS streams encrypted with \mbox{AES-128} using FFmpeg and Cloudflare R2, reducing temporary storage use by 35\% through queue cleanup.
-    \item Built bilingual internship and interview-booking workflows using Next.js, Supabase, and Cloudflare Workers; implemented Africa/Cairo timezone-aware scheduling, least-busy interviewer assignment, database-enforced double-booking prevention, and CI smoke tests.
+    \item Set high-level technical direction; lead backend architecture;\\
+    coordinate a 12-person cross-functional team, leaving implementation methods to each discipline.
+    \item Architected a 26-entity NestJS/PostgreSQL learning platform on Neon/TypeORM; delivered OpenAPI, Firebase Data Connect GraphQL, SDK generation, Paymob webhook verification, idempotency,\\
+    entitlement enforcement, and tenant-scoped RBAC.
+    \item Built BullMQ/Redis ingestion and media pipelines for external microservices; processed HLS encrypted with AES-128 via FFmpeg and Cloudflare R2, cutting temporary storage use by 35\% in staging through queue cleanup.
+    \item Built bilingual internship/interview scheduling in Next.js, Supabase, and Cloudflare Workers; added Africa/Cairo timezone handling, least-busy interviewer assignment, database-enforced double-booking prevention, and CI smoke tests.
 \end{itemize}
 
 %---------------------- PROJECTS ----------------------%
@@ -98,9 +108,11 @@ University of East London \& Ain Shams University \hspace{4pt}|\hspace{4pt} Focu
 
 %---------------------- CREDENTIALS ----------------------%
 \section{Certifications \& Professional Development}
-\begin{itemize}
-    \item \textbf{MongoDB University badges (Nov 2026):} \href{https://www.credly.com/badges/6205d41d-8504-473a-a843-c7f8223f0f4a}{Core Concepts}; \href{https://www.credly.com/badges/202d3920-31b9-46b9-9f3d-c101f29a9b9b}{SQL-to-Document}; \href{https://www.credly.com/badges/e8b503e3-4900-4fed-a4eb-d0065e76e379}{CRUD}.
-    \item \textbf{MongoDB University badges (Dec 2026):} \href{https://www.credly.com/badges/3f93abee-98b6-4574-85fd-660ccd4564ef}{Building AI-Powered Search with MongoDB Vector Search}; \href{https://www.credly.com/badges/f94cfa7b-8e5d-4609-9191-a156a2aa008d}{Building RAG Apps Using MongoDB}.
-\end{itemize}
+{\small
+\textbf{MongoDB University:} \href{https://www.credly.com/badges/3f93abee-98b6-4574-85fd-660ccd4564ef}{Building AI-Powered Search with MongoDB Vector Search};\\
+\hspace*{1em}\href{https://www.credly.com/badges/f94cfa7b-8e5d-4609-9191-a156a2aa008d}{Building RAG Apps Using MongoDB}.\par
+\textbf{IBM Z Day 2026:} \href{https://www.credly.com/go/5KyYmPSm}{AI \& Data}; \href{https://www.credly.com/go/2gEdhjSo}{Modernization}; \href{https://www.credly.com/go/pFI92Nqn}{Security}.\par
+\href{https://www.credly.com/users/ferassahmed285/badges/credly}{View my Credly profile}.
+\par}
 
 \end{document}

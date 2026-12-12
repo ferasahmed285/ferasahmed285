@@ -1,8 +1,8 @@
 # Ferass Ahmed Darwish
 
-### Backend Technical Lead | Computer & AI Engineering
+### Backend Engineering & Technical Leadership | Cloud, Distributed & Embedded Systems
 
-I build secure backend platforms, reliable APIs, and cloud-based systems. At **OptimaTech**, I lead backend engineering, help define company-wide technology direction, and coordinate an 11-person cross-functional team.
+I build secure backend platforms, reliable APIs, and cloud-based systems. At **OptimaTech**, I set high-level technical direction, lead backend architecture, and coordinate a 12-person cross-functional team; implementation approaches remain with each discipline.
 
 [GitHub](https://github.com/ferasahmed285) · [LinkedIn](https://www.linkedin.com/in/ferassdarwish) · [Email](mailto:ferassahmed285@gmail.com) · [Download my CV](./Ferass-Ahmed-Darwish-CV.pdf)
 
@@ -15,13 +15,13 @@ I build secure backend platforms, reliable APIs, and cloud-based systems. At **O
 
 ## Experience
 
-**Technical Lead (Backend Engineering) — OptimaTech**<br>
-*February 2026 – Present · Remote*
+**OptimaTech** · February 2026 – Present · Remote<br>
+*Functional scope: backend engineering and technical leadership*
 
-- Architected Optima Learn's 26-entity NestJS/PostgreSQL platform on Neon and TypeORM; documented APIs with OpenAPI, integrated Firebase Data Connect GraphQL, and automated SDK generation.
-- Implemented Paymob webhook verification and idempotency, entitlement enforcement, and tenant-scoped RBAC.
-- Built BullMQ/Redis ingestion and media pipelines for external microservices; processed HLS streams encrypted with AES-128 using FFmpeg and Cloudflare R2, reducing temporary storage use by **35%** through queue cleanup.
-- Built bilingual internship and interview-booking workflows with Africa/Cairo timezone-aware scheduling, least-busy interviewer assignment, database-enforced double-booking prevention, and CI smoke tests.
+- Set high-level technical direction for a 12-person cross-functional team and lead backend architecture; implementation approaches remain with each discipline.
+- Architected Optima Learn's 26-entity NestJS/PostgreSQL platform on Neon and TypeORM; delivered OpenAPI, Firebase Data Connect GraphQL, SDK generation, Paymob webhook verification, idempotency, entitlement enforcement, and tenant-scoped RBAC.
+- Built BullMQ/Redis ingestion and media pipelines for external microservices; processed HLS streams encrypted with AES-128 using FFmpeg and Cloudflare R2, reducing temporary storage use by **35% in staging** through queue cleanup.
+- Built bilingual internship and interview-booking workflows using Next.js, Supabase, and Cloudflare Workers; added Africa/Cairo timezone-aware scheduling, least-busy interviewer assignment, database-enforced double-booking prevention, and CI smoke tests.
 
 ## Featured Projects
 
@@ -43,9 +43,9 @@ Built a Java banking application and black-box, state-based, integration, and UI
 ## Technical Toolkit
 
 - **Languages:** TypeScript, JavaScript, Python, SQL, Java
-- **Backend:** Node.js, Express.js, NestJS, Next.js, REST/OpenAPI, Firebase Data Connect GraphQL, gRPC, WebSockets, API Gateway, microservices, serverless functions, distributed systems, high availability
-- **Data & security:** PostgreSQL, Neon, Supabase, MySQL, MongoDB, Firestore, Redis, TypeORM, Prisma, query optimization, RLS, OAuth, JWT, RBAC, webhook security, idempotency, rate limiting, caching
-- **Cloud & DevOps:** AWS, CloudFormation, Google Cloud Run and Functions, Railway, Cloudflare Workers/R2, Docker, GitHub Actions, UptimeRobot, secrets management, OWASP Top 10
+- **Backend:** Node.js, Express.js, NestJS, Next.js, REST APIs, OpenAPI, Firebase Data Connect GraphQL, gRPC, WebSockets, API Gateway, microservices, serverless functions, distributed systems, high availability
+- **Data & security:** PostgreSQL, Neon, Supabase, MySQL, MongoDB, Firestore, Redis, TypeORM, Prisma, query optimization, row-level security, OAuth 2.0, JWT, RBAC, webhook security, idempotency, rate limiting, caching, secrets management, OWASP Top 10
+- **Cloud & DevOps:** AWS, CloudFormation, Google Cloud Run, Google Cloud Functions, Railway, Cloudflare Workers, Cloudflare R2, Docker, GitHub Actions, UptimeRobot
 - **Testing:** Postman, contract testing, Jest, Supertest, JUnit 5, TDD
 - **Tools:** Git, Jira, ClickUp, Microsoft Teams, Slack, GitHub Copilot, Claude, Google Antigravity, Kiro CLI, IntelliJ Agent
 - **Integrations & frontend:** BullMQ, FFmpeg, Paymob, Resend, Google Calendar API, React, Tailwind CSS
@@ -57,4 +57,6 @@ University of East London and Ain Shams University · In progress
 
 ## Certifications
 
-MongoDB University badges: [Core Concepts](https://www.credly.com/badges/6205d41d-8504-473a-a843-c7f8223f0f4a) · [SQL-to-Document](https://www.credly.com/badges/202d3920-31b9-46b9-9f3d-c101f29a9b9b) · [CRUD](https://www.credly.com/badges/e8b503e3-4900-4fed-a4eb-d0065e76e379) · [Building AI-Powered Search with MongoDB Vector Search](https://www.credly.com/badges/3f93abee-98b6-4574-85fd-660ccd4564ef) · [Building RAG Apps Using MongoDB](https://www.credly.com/badges/f94cfa7b-8e5d-4609-9191-a156a2aa008d).
+MongoDB University badges: [Building AI-Powered Search with MongoDB Vector Search](https://www.credly.com/badges/3f93abee-98b6-4574-85fd-660ccd4564ef) · [Building RAG Apps Using MongoDB](https://www.credly.com/badges/f94cfa7b-8e5d-4609-9191-a156a2aa008d).
+
+IBM Z Day 2026 badges: [AI & Data](https://www.credly.com/go/5KyYmPSm) · [Modernization](https://www.credly.com/go/2gEdhjSo) · [Security](https://www.credly.com/go/pFI92Nqn). [View my Credly profile](https://www.credly.com/users/ferassahmed285/badges/credly).
