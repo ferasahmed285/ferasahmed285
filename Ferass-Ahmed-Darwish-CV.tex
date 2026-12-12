@@ -27,9 +27,9 @@
     colorlinks=true,
     linkcolor=linkcolor,
     urlcolor=linkcolor,
-    pdftitle={Ferass Ahmed Darwish - Backend Engineering CV},
+    pdftitle={Ferass Ahmed Darwish - Engineering CV},
     pdfauthor={Ferass Ahmed Darwish},
-    pdfsubject={Backend engineering and technical leadership responsibilities}
+    pdfsubject={Backend, distributed, cloud, and embedded systems engineering}
 }
 \pagestyle{empty}
 
@@ -47,24 +47,30 @@
     +20 112 307 3335\\
     \href{mailto:ferassahmed285@gmail.com}{ferassahmed285@gmail.com} \hspace{3pt}|\hspace{3pt}
     \href{https://github.com/ferasahmed285}{github.com/ferasahmed285} \hspace{3pt}|\hspace{3pt}
-    \href{https://www.linkedin.com/in/ferassdarwish}{linkedin.com/in/ferassdarwish}
+    \href{https://www.linkedin.com/in/ferassdarwish}{linkedin.com/in/ferassdarwish}\\
     }
 \end{center}
 \vspace{-4pt}
 
 %---------------------- SUMMARY ----------------------%
 \section{Professional Summary}
-Backend engineer with technical leadership responsibilities, building secure APIs, PostgreSQL platforms, and distributed services; delivered a 26-entity learning platform and reduced temporary media storage by 35\% in staging.
+Backend engineer with technical leadership responsibilities and embedded-systems project experience; delivered a 26-entity \mbox{PostgreSQL} platform and reduced temporary media storage by 35\% in staging.
+
+%---------------------- EDUCATION ----------------------%
+\section{Education}
+\noindent\textbf{B.Eng. Computer \& AI Engineering (Dual Degree)} \hfill \textit{Expected Jan 2028}\\
+University of East London \& Ain Shams University \hspace{4pt}|\hspace{4pt} Focus: Distributed Systems, Cloud Computing
 
 %---------------------- TECHNICAL SKILLS ----------------------%
 \section{Technical Skills}
 \small
 \begin{itemize}
-    \item \textbf{Languages:} TypeScript, JavaScript, Python, SQL, Java
+    \item \textbf{Languages:} TypeScript, JavaScript, Python, C, SQL, Java
     \item \textbf{Backend \& APIs:} Node.js, Express.js, NestJS, Next.js, REST APIs, OpenAPI, Firebase Data Connect GraphQL, gRPC, WebSockets, API Gateway, microservices, serverless functions, distributed systems, high availability
     \item \textbf{Data \& Security:} PostgreSQL (Neon, Supabase), MySQL, MongoDB, Firestore, Redis, TypeORM, Prisma, query optimization, row-level security (RLS), OAuth 2.0, JWT, RBAC, webhook security, idempotency, rate limiting, caching, secrets management, OWASP Top 10
     \item \textbf{Cloud/DevOps:} AWS (EC2, RDS, CloudFormation, IAM), Google Cloud Run, Google Cloud Functions, Railway, Cloudflare Workers, Cloudflare R2, Docker, GitHub Actions, UptimeRobot
     \item \textbf{Testing \& Integrations:} Postman, contract testing, Jest, Supertest, JUnit 5, TDD, BullMQ, FFmpeg, Paymob, Resend, Google Calendar API
+    \item \textbf{Systems \& Embedded:} FreeRTOS, IPC, UART, SysTick, ADC, TCP, CRC, binary protocols
     \item \textbf{Frontend \& Tools:} React, Tailwind CSS, Git, Jira, ClickUp, Microsoft Teams, Slack, GitHub Copilot, Claude, Google Antigravity, Kiro CLI, IntelliJ Agent
 \end{itemize}
 \normalsize
@@ -77,10 +83,9 @@ Backend engineer with technical leadership responsibilities, building secure API
 \begin{itemize}
     \item Set high-level technical direction; lead backend architecture;\\
     coordinate a 12-person cross-functional team, leaving implementation methods to each discipline.
-    \item Architected a 26-entity NestJS/PostgreSQL learning platform on Neon/TypeORM; delivered OpenAPI, Firebase Data Connect GraphQL, SDK generation, Paymob webhook verification, idempotency,\\
-    entitlement enforcement, and tenant-scoped RBAC.
-    \item Built BullMQ/Redis ingestion and media pipelines for external microservices; processed HLS encrypted with AES-128 via FFmpeg and Cloudflare R2, cutting temporary storage use by 35\% in staging through queue cleanup.
-    \item Built bilingual internship/interview scheduling in Next.js, Supabase, and Cloudflare Workers; added Africa/Cairo timezone handling, least-busy interviewer assignment, database-enforced double-booking prevention, and CI smoke tests.
+    \item Architected a 26-entity NestJS/PostgreSQL platform on Neon/TypeORM; delivered OpenAPI, Firebase Data Connect GraphQL/SDK generation, Paymob webhook verification, idempotency, entitlements, and tenant-scoped RBAC.
+    \item Built BullMQ/Redis ingestion and AES-128 HLS pipelines with FFmpeg and Cloudflare R2; queue cleanup cut temporary storage by 35\% in staging.
+    \item Built bilingual internship and interview scheduling with Next.js, Supabase, and Cloudflare Workers; added Cairo timezone handling and database-enforced double-booking prevention.
 \end{itemize}
 
 %---------------------- PROJECTS ----------------------%
@@ -96,23 +101,21 @@ Backend engineer with technical leadership responsibilities, building secure API
     \item Provisioned multi-tier AWS with CloudFormation, including EC2 Auto Scaling, load balancing across Availability Zones, Multi-AZ RDS MySQL, private subnets, and least-privilege IAM.
 \end{itemize}
 
-\projectheader{Automated Banking System and Test Suite}{Java, JUnit 5, JaCoCo, Maven, TestFX}{https://github.com/ferasahmed285/Banking-System}
+\noindent\textbf{Embedded Systems Projects}\hfill{\small C, FreeRTOS, TM4C123, IPC}\par
 \begin{itemize}
-    \item Developed a Java banking application with client and account lifecycle management; created black-box, state-based, integration, and UI tests achieving 100\% branch coverage for core deposit and withdrawal methods.
+    \item \textbf{Smart Kitchen and Bare-Metal Console:} Built FreeRTOS firmware with IPC, safety thresholds, and fault detection; integrated UART, SysTick, and ADC with interrupt-driven sub-millisecond response.
 \end{itemize}
 
-%---------------------- EDUCATION ----------------------%
-\section{Education}
-\noindent\textbf{B.Eng. Computer \& AI Engineering (Dual Degree)} \hfill \textit{Expected Jan 2028}\\
-University of East London \& Ain Shams University \hspace{4pt}|\hspace{4pt} Focus: Distributed Systems, Cloud Computing
+\noindent\textbf{IoT Telemetry Protocol}\hfill{\small Python, TCP, Threading}\par
+\begin{itemize}
+    \item Designed a custom binary protocol and multithreaded TCP server with CRC checksums and session state; reduced payload size by approximately 40\% versus JSON.
+\end{itemize}
 
 %---------------------- CREDENTIALS ----------------------%
 \section{Certifications \& Professional Development}
 {\small
-\textbf{MongoDB University:} \href{https://www.credly.com/badges/3f93abee-98b6-4574-85fd-660ccd4564ef}{Building AI-Powered Search with MongoDB Vector Search};\\
-\hspace*{1em}\href{https://www.credly.com/badges/f94cfa7b-8e5d-4609-9191-a156a2aa008d}{Building RAG Apps Using MongoDB}.\par
-\textbf{IBM Z Day 2026:} \href{https://www.credly.com/go/5KyYmPSm}{AI \& Data}; \href{https://www.credly.com/go/2gEdhjSo}{Modernization}; \href{https://www.credly.com/go/pFI92Nqn}{Security}.\par
-\href{https://www.credly.com/users/ferassahmed285/badges/credly}{View my Credly profile}.
+\textbf{MongoDB University:} \href{https://www.credly.com/badges/6205d41d-8504-473a-a843-c7f8223f0f4a}{MongoDB Overview: Core Concepts and Architecture}; \href{https://www.credly.com/badges/202d3920-31b9-46b9-9f3d-c101f29a9b9b}{From Relational Model (SQL) to MongoDBs Document Model}; \href{https://www.credly.com/badges/e8b503e3-4900-4fed-a4eb-d0065e76e379}{CRUD Operations in MongoDB}; \href{https://www.credly.com/badges/3f93abee-98b6-4574-85fd-660ccd4564ef}{Building AI-Powered Search with MongoDB Vector Search}; \href{https://www.credly.com/badges/f94cfa7b-8e5d-4609-9191-a156a2aa008d}{Building RAG Apps Using MongoDB}.\par
+\textbf{IBM Z Day 2026:} \href{https://www.credly.com/go/5KyYmPSm}{AI \& Data}; \href{https://www.credly.com/go/2gEdhjSo}{Modernization}; \href{https://www.credly.com/go/pFI92Nqn}{Security}.
 \par}
 
 \end{document}

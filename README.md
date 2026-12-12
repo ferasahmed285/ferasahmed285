@@ -12,6 +12,13 @@ I build secure backend platforms, reliable APIs, and cloud-based systems. At **O
 - Develop secure APIs, payment-webhook safeguards, tenant-scoped access controls, and async processing pipelines
 - Deploy and operate systems across **AWS, Google Cloud Run, Railway, and Cloudflare**
 - Build timezone-aware scheduling and encrypted-media workflows, with automated tests and CI
+- Develop embedded firmware and IoT networking projects alongside cloud and backend systems
+
+## Education
+
+**B.Eng. in Computer & AI Engineering (Dual Degree)**<br>
+University of East London and Ain Shams University · Expected Jan 2028<br>
+Focus: Distributed Systems and Cloud Computing
 
 ## Experience
 
@@ -35,28 +42,29 @@ AWS · CloudFormation · Bash · MySQL
 
 Provisioned multi-tier infrastructure with EC2 Auto Scaling, load balancing across Availability Zones, Multi-AZ RDS MySQL, private subnets, and least-privilege IAM.
 
-### [Automated Banking System and Test Suite](https://github.com/ferasahmed285/Banking-System)
-Java · JUnit 5 · JaCoCo · Maven · TestFX
+### Embedded Systems Projects
 
-Built a Java banking application and black-box, state-based, integration, and UI tests achieving **100% branch coverage** for core deposit and withdrawal methods.
+- **Smart Kitchen and Bare-Metal Console:** Built FreeRTOS firmware with IPC, safety thresholds, and fault detection; integrated UART, SysTick, and ADC with interrupt-driven sub-millisecond response.
+
+### IoT Telemetry Protocol
+
+Python · TCP · Threading
+
+Designed a custom binary protocol and multithreaded TCP server with CRC checksums and session state, reducing payload size by approximately **40%** versus JSON.
 
 ## Technical Toolkit
 
-- **Languages:** TypeScript, JavaScript, Python, SQL, Java
+- **Languages:** TypeScript, JavaScript, Python, C, SQL, Java
 - **Backend:** Node.js, Express.js, NestJS, Next.js, REST APIs, OpenAPI, Firebase Data Connect GraphQL, gRPC, WebSockets, API Gateway, microservices, serverless functions, distributed systems, high availability
 - **Data & security:** PostgreSQL, Neon, Supabase, MySQL, MongoDB, Firestore, Redis, TypeORM, Prisma, query optimization, row-level security, OAuth 2.0, JWT, RBAC, webhook security, idempotency, rate limiting, caching, secrets management, OWASP Top 10
 - **Cloud & DevOps:** AWS, CloudFormation, Google Cloud Run, Google Cloud Functions, Railway, Cloudflare Workers, Cloudflare R2, Docker, GitHub Actions, UptimeRobot
 - **Testing:** Postman, contract testing, Jest, Supertest, JUnit 5, TDD
+- **Systems & embedded:** FreeRTOS, IPC, UART, SysTick, ADC, interrupt-driven I/O, TCP sockets, binary protocols, CRC checksums
 - **Tools:** Git, Jira, ClickUp, Microsoft Teams, Slack, GitHub Copilot, Claude, Google Antigravity, Kiro CLI, IntelliJ Agent
 - **Integrations & frontend:** BullMQ, FFmpeg, Paymob, Resend, Google Calendar API, React, Tailwind CSS
 
-## Education
-
-**Dual B.Eng. in Computer & AI Engineering**<br>
-University of East London and Ain Shams University · In progress
-
 ## Certifications
 
-MongoDB University badges: [Building AI-Powered Search with MongoDB Vector Search](https://www.credly.com/badges/3f93abee-98b6-4574-85fd-660ccd4564ef) · [Building RAG Apps Using MongoDB](https://www.credly.com/badges/f94cfa7b-8e5d-4609-9191-a156a2aa008d).
+MongoDB University certificates: [MongoDB Overview: Core Concepts and Architecture](https://www.credly.com/badges/6205d41d-8504-473a-a843-c7f8223f0f4a) · [From Relational Model (SQL) to MongoDBs Document Model](https://www.credly.com/badges/202d3920-31b9-46b9-9f3d-c101f29a9b9b) · [CRUD Operations in MongoDB](https://www.credly.com/badges/e8b503e3-4900-4fed-a4eb-d0065e76e379) · [Building AI-Powered Search with MongoDB Vector Search](https://www.credly.com/badges/3f93abee-98b6-4574-85fd-660ccd4564ef) · [Building RAG Apps Using MongoDB](https://www.credly.com/badges/f94cfa7b-8e5d-4609-9191-a156a2aa008d).
 
-IBM Z Day 2026 badges: [AI & Data](https://www.credly.com/go/5KyYmPSm) · [Modernization](https://www.credly.com/go/2gEdhjSo) · [Security](https://www.credly.com/go/pFI92Nqn). [View my Credly profile](https://www.credly.com/users/ferassahmed285/badges/credly).
+IBM Z Day 2026 badges: [AI & Data](https://www.credly.com/go/5KyYmPSm) · [Modernization](https://www.credly.com/go/2gEdhjSo) · [Security](https://www.credly.com/go/pFI92Nqn).
